@@ -9,7 +9,7 @@
 <div id="pdf-viewer"></div>
 
 <script>
-var url = "path/to/your/document.pdf";
+var url = "https://github.com/TheRealHezma/Group-project/blob/main/Splash%20Page.pdf";
 
 pdfjsLib.getDocument(url).promise.then(function(pdfDoc_) {
     var pdfDoc = pdfDoc_;
